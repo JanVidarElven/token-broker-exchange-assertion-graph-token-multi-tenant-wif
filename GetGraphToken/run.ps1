@@ -34,7 +34,7 @@ function ConvertTo-BoolDefaultFalse {
 $targetTenant = $Request.Params.tenantId
 if ([string]::IsNullOrWhiteSpace($targetTenant)) {
     Push-OutputBinding -Name Response -Value (New-JsonResponse -StatusCode 400 -Body @{
-        error = "Missing tenantId in route. Use: /api/GetGraphToken/{tenantId}"
+        error = "Missing tenantId in route. Use: /api/graphtoken/{tenantId}"
     })
     return
 }

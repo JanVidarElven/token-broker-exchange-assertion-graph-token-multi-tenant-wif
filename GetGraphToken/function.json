@@ -6,7 +6,7 @@
       "direction": "in",
       "name": "Request",
       "methods": [ "get" ],
-      "route": "GetGraphToken/{tenantId}"
+      "route": "graphtoken/{tenantId}"
     },
     {
       "type": "http",
